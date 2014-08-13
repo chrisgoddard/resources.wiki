@@ -1,4 +1,3 @@
-## Email
 
 **Transactional Email Templates - MailGun**
 
